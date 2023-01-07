@@ -1,4 +1,3 @@
-# Devices
 ## Controllers
 ### Table of features
 
