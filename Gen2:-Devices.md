@@ -1,6 +1,5 @@
 Gen2 devices use software defined MAC addresses, so as a precaution we need to keep track of them to avoid collisions 
 
-For Westminster Under School:
 
 | Serial        | MAC Address       |  Notes                                                                                 |
 |---------------|-------------------|----------------------------------------------------------------------------------------|
